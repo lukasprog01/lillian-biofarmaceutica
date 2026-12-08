@@ -81,7 +81,7 @@
   <main>
     <section class="hero" id="inicio">
       <div class="container hero-grid">
-        <div>
+        <div class="hero-copy">
           <span class="kicker">BIOFARMACÊUTICA · ASSISTÊNCIA &amp; SERVIÇOS FARMACÊUTICOS</span>
           <h1>Excelência farmacêutica com <em>precisão técnica</em>, escuta e cuidado ao público.</h1>
           <p class="hero-lead">Lillian alia formação biofarmacêutica sólida e domínio prático completo — do atendimento acolhedor ao público, dispensação e serviços clínicos até a conferência criteriosa de receituários, manejo do SNGPC e entrada de mercadorias.</p>
@@ -99,12 +99,17 @@
           </div>
         </div>
         <div class="hero-frame">
-          <div class="hero-arch">
-            <img src="assets/hero.jpg" alt="Lillian, Biofarmacêutica, em ambiente farmacêutico" width="1200" height="1500">
-          </div>
-          <div class="hero-seal">
-            <span class="seal-dot" aria-hidden="true"></span>
-            <span style="font-size:.84rem;font-weight:600;color:var(--brand-primary);">Biofarmacêutica · Técnica &amp; Acolhimento</span>
+          <div class="hero-stage is-playing" id="heroStage" role="img" aria-label="Lillian, Biofarmacêutica, entrando em cena da direita para a esquerda e sorrindo para a câmera">
+            <img class="hero-seq-img seq-f1" src="assets/frame-01.jpg" alt="" width="864" height="1152" loading="eager" fetchpriority="high" decoding="sync">
+            <img class="hero-seq-img seq-f2" src="assets/frame-02.jpg" alt="" width="864" height="1152" loading="eager" decoding="sync">
+            <img class="hero-seq-img seq-f3" src="assets/frame-03.jpg" alt="Lillian, Biofarmacêutica, sorrindo de frente com jaleco branco" width="864" height="1152" loading="eager" fetchpriority="high" decoding="sync">
+            <div class="hero-stage-controls">
+              <div class="hero-seal">
+                <span class="seal-dot" aria-hidden="true"></span>
+                <span style="font-size:.8rem;font-weight:600;color:var(--brand-primary);">Biofarmacêutica</span>
+              </div>
+              <button type="button" class="replay-btn" id="replayHero" aria-label="Rever animação de entrada">↺ Rever</button>
+            </div>
           </div>
         </div>
       </div>

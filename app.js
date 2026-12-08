@@ -51,6 +51,16 @@
     revealNodes.forEach(function (node) { node.classList.add('visible'); });
   }
 
+  const replayBtn = document.getElementById('replayHero');
+  const heroStage = document.getElementById('heroStage');
+  if (replayBtn && heroStage) {
+    replayBtn.addEventListener('click', function () {
+      heroStage.classList.remove('is-playing');
+      void heroStage.offsetWidth;
+      heroStage.classList.add('is-playing');
+    });
+  }
+
   document.querySelectorAll('.faq-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
       const item = btn.closest('.faq-item');
